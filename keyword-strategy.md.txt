@@ -1,0 +1,19 @@
+# Keyword + Intent Strategy
+
+## Primary Keyword
+Best Dental Clinic in Bangalore
+
+## Search Intent
+Users searching for trusted dental services in Bangalore.
+
+## Supporting Keywords
+- Dental Implant Cost in Bangalore
+- Teeth Whitening Bangalore
+- Emergency Dentist Bangalore
+- Teeth Cleaning Services Bangalore
+
+## SEO Strategy
+- Use local keywords naturally
+- Create supporting blogs around user questions
+- Add internal linking between blogs
+- Focus on readable and helpful content

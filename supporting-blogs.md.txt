@@ -1,0 +1,31 @@
+# Prompt
+
+Generate supporting SEO blogs for a dental clinic in Bangalore.
+
+Include:
+- FAQ-based blogs
+- Service-specific blogs
+- Local SEO topics
+
+# Output
+
+# Supporting Blogs
+
+## 1. Dental Implant Cost in Bangalore
+Learn about implant pricing, procedure details, and recovery process.
+
+## 2. Teeth Whitening – Is It Safe?
+Understand the benefits and safety of professional whitening treatments.
+
+## 3. How to Choose the Right Dentist
+Important factors to consider before selecting a dental clinic.
+
+## 4. Best Teeth Cleaning Services in Bangalore
+Why regular cleaning is important for oral hygiene.
+
+## 5. Emergency Dental Care in Bangalore
+What to do during dental emergencies and where to seek immediate care.
+
+
+
+
